@@ -66,5 +66,14 @@
         "kind": "news"
       }
     ]
+  },
+  {
+    "number": 3,
+    "date": "2026-12-03",
+    "date_it": "03.12.2026",
+    "period_start": "24.11.2026",
+    "period_end": "03.12.2026",
+    "headline": "settimana senza novita rilevanti",
+    "items": []
   }
 ]
