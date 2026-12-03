@@ -1,16 +1,16 @@
-# Briefing UAP - il resoconto del venerdi
+# Resoconto UAP - il resoconto del venerdi
 
 Ogni venerdi alle 06:00 UTC questo repository genera da solo un resoconto sulle notizie
 UAP/UFO piu rilevanti della settimana, pubblica il sito e manda l'email con i link alle fonti.
 
-- **Il sito**: https://akramelallouchi-design.github.io/briefing-uap/
+- **Il sito**: https://akramelallouchi-design.github.io/resoconto-uap/
 - **Il motore**: `pipeline/run.py` (raccolta, filtri, rendering, PDF, email)
 - **Il calendario**: `.github/workflows/weekly.yml`
 
 ## Come si usa
 
 Non serve fare niente: il workflow parte da solo. Per forzare un'edizione subito vai su
-**Actions -> Briefing UAP - edizione del venerdi -> Run workflow**.
+**Actions -> Resoconto UAP - edizione del venerdi -> Run workflow**.
 
 ## Segreti richiesti
 
