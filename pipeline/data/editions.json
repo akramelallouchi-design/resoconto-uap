@@ -48,5 +48,23 @@
         "kind": "news"
       }
     ]
+  },
+  {
+    "number": 2,
+    "date": "2026-12-03",
+    "date_it": "03.12.2026",
+    "period_start": "24.11.2026",
+    "period_end": "03.12.2026",
+    "headline": "L'analisi dell'ufficio AARO su un rilevamento del 2023 riaccende l'attenzione sui fenomeni anomali (ma esclude prove extraterrestri)",
+    "items": [
+      {
+        "title": "L'analisi dell'ufficio AARO su un rilevamento del 2023 riaccende l'attenzione sui fenomeni anomali (ma esclude prove extraterrestri)",
+        "link": "https://www.lasicilia.it/video/la-sicilia-tv/3094135/la-traccia-radar-a-quasi-3-000-km-h-e-i-filmati-mai-visti-i-nuovi-video-ufo-del-pentagono.html",
+        "source": "lasicilia.it",
+        "date": "2026-11-28",
+        "summary": "",
+        "kind": "news"
+      }
+    ]
   }
 ]
