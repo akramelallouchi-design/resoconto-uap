@@ -2,9 +2,8 @@ name: Briefing UAP - edizione del venerdi
 
 on:
   schedule:
-    # ogni venerdi alle 06:00 UTC (07:00 o 08:00 in Italia secondo l'ora legale)
     - cron: "0 6 * * 5"
-  workflow_dispatch: {}   # permette anche l'avvio manuale da Actions
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -40,7 +39,7 @@ jobs:
           DRY_RUN: "0"
         run: python pipeline/run.py
 
-      - name: Salva lo storico delle edizioni nel repository
+      - name: Salva lo storico delle edizioni
         run: |
           git config user.name "briefing-uap-bot"
           git config user.email "briefing-uap-bot@users.noreply.github.com"
@@ -54,8 +53,10 @@ jobs:
           path: pipeline/out
 
       - name: Pubblica su GitHub Pages
-        uses: actions/deploy-pages@v4
         id: deployment
+        uses: actions/deploy-pages@v4
 
       - name: Riepilogo
-        run: echo "Sito aggiornato: ${{ steps.deployment.outputs.page_url }}"
+        run: |
+          echo "Sito aggiornato."
+          echo "${{ steps.deployment.outputs.page_url }}"
