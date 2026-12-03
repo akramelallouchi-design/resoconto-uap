@@ -45,6 +45,9 @@ jobs:
             -e 's/BRIEFING UAP/RESOCONTO UAP/g' \
             -e 's/Briefing UAP/Resoconto UAP/g'
 
+      - name: Genera la pagina dossier documenti
+        run: python pipeline/dossier.py
+
       - name: Salva lo storico delle edizioni
         run: |
           git config user.name "resoconto-uap-bot"
