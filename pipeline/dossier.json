@@ -1,1 +1,171 @@
-PLACEHOLDER_JSON
+{
+  "title": "Dossier documenti",
+  "subtitle": "Visione remota, trance e ipnosi, plasmoidi. Documenti e studi con il link alla fonte originale: nessuna sintesi nostra, nessun titolo inventato.",
+  "categories": [
+    {
+      "id": "remote-viewing",
+      "name": "Visione remota",
+      "note": "Il programma militare americano di spionaggio psichico, dal 1972 al 1995. La collezione si chiama STAR GATE: 11.985 documenti, 89.901 pagine, rilasciate dalla CIA.",
+      "docs": [
+        {
+          "title": "Collezione STAR GATE (CIA)",
+          "source": "CIA — FOIA Reading Room",
+          "year": "1972-1995",
+          "type": "Raccolta",
+          "note": "L'intero archivio: oltre 11.900 documenti sul programma di visione remota, dalle sessioni operative alle valutazioni interne.",
+          "why": "È il punto di partenza: tutto il resto del dossier ne è un estratto.",
+          "url": "https://www.cia.gov/readingroom/collection/stargate"
+        },
+        {
+          "title": "Analysis and Assessment of Gateway Process",
+          "source": "US Army Intelligence and Security Command — per la CIA",
+          "year": "1983",
+          "type": "Rapporto · 29 pagine",
+          "note": "Il documento più citato di tutta la collezione: l'analisi tecnica del Gateway Experience, cioè le tecniche di stati alterati usate nel programma.",
+          "why": "Spiega il metodo (onde cerebrali, focalizzazione) con linguaggio militare, non new age.",
+          "url": "https://www.cia.gov/readingroom/document/cia-rdp96-00788r001700210016-5"
+        },
+        {
+          "title": "An Evaluation of Remote Viewing: Research and Applications",
+          "source": "American Institutes for Research — per la CIA",
+          "year": "1995",
+          "type": "Valutazione scientifica · 206 pagine",
+          "note": "La revisione indipendente che portò alla chiusura del programma: esamina 20 anni di esperimenti e ne misura i limiti statistici.",
+          "why": "È il controcanto necessario: senza questo, il resto si legge male.",
+          "url": "https://www.cia.gov/readingroom/document/cia-rdp96-00791r000200180006-4"
+        },
+        {
+          "title": "STAR GATE Project: An Overview",
+          "source": "Defense Intelligence Agency",
+          "year": "1993",
+          "type": "Rapporto · 29 pagine",
+          "note": "La storia del programma raccontata dall'agenzia che lo gestiva, con i nomi dei sotto-progetti (GRILL FLAME, CENTER LANE, SUN STREAK).",
+          "why": "È la mappa che serve per orientarsi nell'archivio.",
+          "url": "https://www.cia.gov/readingroom/document/cia-rdp96-00789r002800180001-2"
+        },
+        {
+          "title": "STAR GATE — scheda con i documenti chiave",
+          "source": "Federation of American Scientists",
+          "year": "2005",
+          "type": "Guida",
+          "note": "Indice ragionato curato dalla FAS, con il saggio di Hal Puthoff sull'avvio del programma allo Stanford Research Institute.",
+          "why": "Utile come indice: collega i documenti ufficiali ai protagonisti.",
+          "url": "https://irp.fas.org/program/collect/stargate.htm"
+        },
+        {
+          "title": "Guida all'archivio Star Gate della CIA",
+          "source": "IRVA (International Remote Viewing Association)",
+          "year": "in aggiornamento",
+          "type": "Guida",
+          "note": "Come è organizzata la collezione, a cura di Paul H. Smith, ex ufficiale dell'esercito che lavorò nel programma: 50 documenti scelti più l'archivio completo.",
+          "why": "Fa risparmiare ore dentro le migliaia di pratiche dell'archivio.",
+          "url": "https://www.irva.org/stargate-guide"
+        },
+        {
+          "title": "The Stargate Collection — 89.901 pagine in PDF leggibili",
+          "source": "The Black Vault",
+          "year": "2020",
+          "type": "Archivio · download libero",
+          "note": "L'intera collezione convertita dagli scansioni originali in PDF ricercabili, scaricabile gratis. La CIA l'aveva consegnata su 14 CD in migliaia di file .tif non indicizzati.",
+          "why": "Se la lettura a schermo sul sito CIA è scomoda, questa è la stessa cosa in formato consultabile.",
+          "url": "https://www.theblackvault.com/documentarchive/the-stargate-collection"
+        }
+      ]
+    },
+    {
+      "id": "trance",
+      "name": "Trance, ipnosi e stati alterati",
+      "note": "Le sedute ipnotiche del passato, e il contesto militare in cui l'ipnosi è stata studiata come strumento operativo. Materiale scomodo: qui dentro c'è di tutto, dal caso Hill agli esperimenti MKULTRA.",
+      "docs": [
+        {
+          "title": "Aboard a Flying Saucer — The Adventures of Two 'Kidnapped' Humans",
+          "source": "CIA CREST (dal caso Betty e Barney Hill)",
+          "year": "1966",
+          "type": "Articolo · sedute ipnotiche",
+          "note": "La trascrizione delle sessioni sotto ipnosi del caso più studiato della storia: Betty e Barney Hill, col medico Benjamin Simon. Conservata negli archivi CIA.",
+          "why": "È il documento originale da cui nasce tutto il filone della regressione ipnotica in ambito UAP.",
+          "url": "https://www.cia.gov/readingroom/docs/CIA-RDP81R00560R000100010003-8.pdf"
+        },
+        {
+          "title": "Testing Methods of Hypnosis",
+          "source": "CIA — collezione MKULTRA",
+          "year": "1960",
+          "type": "Memorandum",
+          "note": "Programma per testare tecniche ipnotiche diverse dalla psicoterapia, «applicabili a problemi clandestini».",
+          "why": "Mostra che l'interesse per la trance non era spirituale: era operativo.",
+          "url": "https://www.cia.gov/readingroom/document/00184616"
+        },
+        {
+          "title": "Hypnotism and Covert Operations",
+          "source": "CIA — programma ARTICHOKE",
+          "year": "anni '50",
+          "type": "Rapporto tecnico",
+          "note": "Manuale su induzione, suggestionabilità, regressione d'età e amnesia post-ipnotica, con applicazioni sul campo.",
+          "why": "È il contesto che spiega perché le sedute registrate di quegli anni vadano lette con cautela.",
+          "url": "https://www.cia.gov/readingroom/document/00140404"
+        },
+        {
+          "title": "MKUltra: cosa c'è davvero nei documenti",
+          "source": "National Security Archive (George Washington University)",
+          "year": "2026",
+          "type": "Dossier di ricerca",
+          "note": "Raccolta commentata dei documenti sul controllo mentale, con l'uso combinato di narcosi e ipnosi per indurre regressione e amnesia.",
+          "why": "Separa i documenti verificati dalle leggende che ci sono cresciute sopra.",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence/2026-06-29/mkultra-declassification-task-force-should-focus-real-secrets"
+        },
+        {
+          "title": "Psychological Correlates of the UFO Abduction Experience",
+          "source": "Concordia University — tesi di dottorato",
+          "year": "1998",
+          "type": "Studio · testo integrale",
+          "note": "Esperimento controllato: suggestioni pre-ipnotiche vengono incorporate nei racconti di rapimento anche da persone che non ne hanno mai avuti.",
+          "why": "È il dato che ogni resoconto in trance dovrebbe avere accanto.",
+          "url": "https://spectrum.library.concordia.ca/id/eprint/525/1/NQ39622.pdf"
+        },
+        {
+          "title": "Toward an Explanation of the UFO Abduction Phenomenon",
+          "source": "Newman & Baumeister — Review of General Psychology",
+          "year": "1996",
+          "type": "Articolo scientifico",
+          "note": "Analisi dei meccanismi di elaborazione ipnotica e falsi ricordi, con estratti di sedute reali.",
+          "why": "Utile per distinguere la buona fede del testimone dall'attendibilità del ricordo.",
+          "url": "https://gwern.net/doc/psychiatry/1996-newman.pdf"
+        }
+      ]
+    },
+    {
+      "id": "plasmoidi",
+      "name": "Plasmoidi e fenomeni luminosi",
+      "note": "Le luci che si comportano come oggetti: il caso norvegese di Hessdalen, studiato con strumenti dal 1983 e mai spiegato del tutto. È il laboratorio naturale più serio per l'ipotesi al plasma.",
+      "docs": [
+        {
+          "title": "Project Hessdalen — archivio storico",
+          "source": "Project Hessdalen (Norvegia)",
+          "year": "1983-oggi",
+          "type": "Progetto di ricerca",
+          "note": "La valle dove dal 1981 si osservano luci anomale: centinaia di avvistamenti, stazioni di misura automatiche, dati raccolti per quarant'anni.",
+          "why": "Non è un archivio di testimonianze: è una serie strumentale continua.",
+          "url": "https://old.hessdalen.org/index_e.shtml"
+        },
+        {
+          "title": "Rapporto tecnico della campagna 1984",
+          "source": "Project Hessdalen — Erling Strand",
+          "year": "1984",
+          "type": "Rapporto tecnico",
+          "note": "53 osservazioni registrate in cinque settimane di campo, con fotometri, radar e spettrografi.",
+          "why": "Il documento fondativo: prima serie di misure, non racconti.",
+          "url": "https://old.hessdalen.org/reports/hpreport84.shtml"
+        },
+        {
+          "title": "Transient luminous phenomena in the low atmosphere of Hessdalen",
+          "source": "Acta Astronautica (Elsevier)",
+          "year": "2010",
+          "type": "Articolo peer-reviewed",
+          "note": "Oltre dieci anni di campagne: i fenomeni hanno densità sufficiente a riflettere i radar pur restando invisibili all'ottico, coerente con un plasma a vortice.",
+          "why": "È la migliore formulazione scientifica dell'ipotesi plasmoidi applicata a un caso reale.",
+          "url": "https://doi.org/10.1016/j.actaastro.2010.02.009"
+        }
+      ]
+    }
+  ]
+}
