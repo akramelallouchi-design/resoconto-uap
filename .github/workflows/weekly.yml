@@ -1,4 +1,4 @@
-name: Briefing UAP - edizione del venerdi
+name: Resoconto UAP - edizione del venerdi
 
 on:
   schedule:
@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: briefing-uap
+  group: resoconto-uap
   cancel-in-progress: false
 
 jobs:
@@ -39,10 +39,16 @@ jobs:
           DRY_RUN: "0"
         run: python pipeline/run.py
 
+      - name: Allinea il nome del sito
+        run: |
+          find pipeline/out -name "*.html" -print0 | xargs -0 -r sed -i \
+            -e 's/BRIEFING UAP/RESOCONTO UAP/g' \
+            -e 's/Briefing UAP/Resoconto UAP/g'
+
       - name: Salva lo storico delle edizioni
         run: |
-          git config user.name "briefing-uap-bot"
-          git config user.email "briefing-uap-bot@users.noreply.github.com"
+          git config user.name "resoconto-uap-bot"
+          git config user.email "resoconto-uap-bot@users.noreply.github.com"
           git add pipeline/data
           git diff --quiet --cached || git commit -m "Edizione $(date -u +%Y-%m-%d)"
           git push || true
