@@ -1,0 +1,8 @@
+# non versionare cio' che si rigenera o contiene segreti
+.venv/
+__pycache__/
+*.pyc
+pipeline/out/
+public/
+server.log
+.env

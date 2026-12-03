@@ -1,0 +1,51 @@
+{
+  "recipient": "akramelallouchi@gmail.com",
+  "site_title": "Briefing UAP",
+  "site_url": "https://akramelallouchi-design.github.io/briefing-uap/",
+  "window_days": 9,
+  "max_items": 7,
+  "bing_queries": [
+    { "q": "UAP disclosure", "setlang": "en" },
+    { "q": "AARO UAP report", "setlang": "en" },
+    { "q": "Pentagon UFO files declassified", "setlang": "en" },
+    { "q": "UAP UFO", "setlang": "it" }
+  ],
+  "feeds": [
+    {
+      "name": "NewsNation - UAP",
+      "url": "https://www.newsnationnow.com/space/ufo/feed/",
+      "required": []
+    },
+    {
+      "name": "Disclosure Diaries",
+      "url": "https://www.disclosurediaries.com/feed",
+      "required": ["disclosure", "uap"]
+    },
+    {
+      "name": "Space.com",
+      "url": "https://www.space.com/feeds/all",
+      "required": ["uap", "ufo", "anomalous"]
+    }
+  ],
+  "hard_terms": [
+    "aaro", "pursue", "declassif", "desecret", "hearing", "audizione", "congress",
+    "senate", "pentagon", "dia", "cia", "nsa", "fbi", "foia", "radar", "report",
+    "rapporto", "documenti", "document", "whistleblower", "kosloski", "oversight",
+    "uap act", "ndaa", "disclosure act", "material", "audit", "inspector general"
+  ],
+  "priority_terms": [
+    "aaro", "pursue", "declassif", "hearing", "audizione", "congress", "senate",
+    "pentagon", "dia", "cia", "nsa", "fbi", "report", "whistleblower", "foia",
+    "radar", "material", "reid", "kosloski", "uap"
+  ],
+  "official_pages": [
+    { "name": "NARA - Record Group 615 (collezione UAP)", "url": "https://www.archives.gov/research/topics/uaps/rg-615" },
+    { "name": "NARA - download massivi record UAP", "url": "https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download" },
+    { "name": "AARO - UAP Records", "url": "https://www.aaro.mil/UAP-Records" },
+    { "name": "Dipartimento della Guerra - WAR.GOV/UFO (PURSUE)", "url": "https://www.war.gov/UFO/" },
+    { "name": "DIA - FOIA Electronic Reading Room", "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room" },
+    { "name": "CIA - CREST Reading Room", "url": "https://www.cia.gov/readingroom/" },
+    { "name": "FBI - Vault UFO", "url": "https://vault.fbi.gov/UFO" },
+    { "name": "NSA - documenti UFO piu richiesti", "url": "https://www.nsa.gov/Helpful-Links/NSA-FOIA/Frequently-Requested-Information/Unidentified-Flying-Objects-UFOs" }
+  ]
+}
