@@ -75,5 +75,14 @@
     "period_end": "03.12.2026",
     "headline": "settimana senza novita rilevanti",
     "items": []
+  },
+  {
+    "number": 4,
+    "date": "2026-12-04",
+    "date_it": "04.12.2026",
+    "period_start": "25.11.2026",
+    "period_end": "04.12.2026",
+    "headline": "settimana senza novita rilevanti",
+    "items": []
   }
 ]
