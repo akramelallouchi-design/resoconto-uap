@@ -84,5 +84,47 @@
     "period_end": "04.12.2026",
     "headline": "settimana senza novita rilevanti",
     "items": []
+  },
+  {
+    "number": 5,
+    "date": "2026-12-11",
+    "date_it": "11.12.2026",
+    "period_start": "02.12.2026",
+    "period_end": "11.12.2026",
+    "headline": "UAP | What is the current status of the Disclosure Act?",
+    "items": [
+      {
+        "title": "UAP | What is the current status of the Disclosure Act?",
+        "link": "https://note.com/wataboshi/n/nbb50bb857475?hl=en",
+        "source": "note.com",
+        "date": "2026-12-08",
+        "summary": "This article summarizes the overview of the UAP Disclosure Act and its progress as of December 9, 2026 (Japan Standard Time), based on publicly available information.* AI assistance was used in ...",
+        "kind": "news"
+      },
+      {
+        "title": "Disclosure Diaries Update #117",
+        "link": "https://www.disclosurediaries.com/disclosure-diaries-weekly-update-117/",
+        "source": "disclosurediaries.com",
+        "date": "2026-12-07",
+        "summary": "A summary of notable Disclosure updates from Nov 30-Dec 6, 2026",
+        "kind": "news"
+      },
+      {
+        "title": "Anthony Scaramucci's attempt at UFO 'disclosure day' went down in flames",
+        "link": "https://www.newsnationnow.com/space/ufo/anthony-scaramucci-ufo-request-white-house/",
+        "source": "newsnationnow.com",
+        "date": "2026-12-06",
+        "summary": "Anthony Scaramucci recently ran into NewsNation special correspondent Ross Coulthart.",
+        "kind": "news"
+      },
+      {
+        "title": "JFK, the CIA and UFOs: Ross Coulthart reacts to newly reviewed records | Reality Check",
+        "link": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/jfk-the-cia-and-ufos-ross-coulthart-reacts-to-newly-reviewed-records-reality-check/",
+        "source": "newsnationnow.com",
+        "date": "2026-12-06",
+        "summary": "Ross Coulthart shares a conversation he had with Anthony Scaramucci about UFO files and he reacts to newly reviewed JFK assassination records.",
+        "kind": "news"
+      }
+    ]
   }
 ]
