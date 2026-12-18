@@ -126,5 +126,71 @@
         "kind": "news"
       }
     ]
+  },
+  {
+    "number": 6,
+    "date": "2026-12-18",
+    "date_it": "18.12.2026",
+    "period_start": "09.12.2026",
+    "period_end": "18.12.2026",
+    "headline": "Declassified government files show unexplained Indiana UFO encounter",
+    "items": [
+      {
+        "title": "Declassified government files show unexplained Indiana UFO encounter",
+        "link": "https://www.indystar.com/story/news/2026/12/16/declassified-government-files-show-unexplained-indiana-ufo-encounter/93253004007/",
+        "source": "indystar.com",
+        "date": "2026-12-16",
+        "summary": "A well-respected Indiana couple saw something unexplainable in the sky in 1953, recently declassified documents show.",
+        "kind": "news"
+      },
+      {
+        "title": "Pentagon UAP files part 9: 1952 flying saucer wave and more",
+        "link": "https://earthsky.org/human-world/pentagon-uap-files-part-9-washington-dc-1952/",
+        "source": "earthsky.org",
+        "date": "2026-12-16",
+        "summary": "The U.S. government released the 9th batch of its Pentagon UAP files on December 11, 2026, including the \"flying saucer\" wave over Washington, D.C. in 1952.",
+        "kind": "news"
+      },
+      {
+        "title": "Fragments found from meteor may open door for UAP research: Loeb",
+        "link": "https://www.newsnationnow.com/space/material-planet-uap-research-avi-loeb/",
+        "source": "newsnationnow.com",
+        "date": "2026-12-15",
+        "summary": "\"Never before was a material delivered to Earth from a large object, a meter in size was discovered,\" Loeb said.",
+        "kind": "news"
+      },
+      {
+        "title": "Jake Barber's bombshell UFO claims: Biological materials that levitate? | Reality Check",
+        "link": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/jack-barbers-bombshell-ufo-claims-biological-materials-that-levitate-reality-check/",
+        "source": "newsnationnow.com",
+        "date": "2026-12-13",
+        "summary": "Ross Coulthart examines extraordinary new allegations from UAP whistleblower Jake Barber about secret government research into potentially nonhuman biological materials.",
+        "kind": "news"
+      },
+      {
+        "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
+        "link": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs",
+        "source": "foxnews.com",
+        "date": "2026-12-13",
+        "summary": "Lawmakers across North America push for UAP records as Rep. Eric Burlison targets NASA and Raytheon over alleged \"exotic materials\" and human testing.",
+        "kind": "news"
+      },
+      {
+        "title": "Latest UFO files reinforce presence of glowing orbs: UAP researcher | Elizabeth Vargas Reports",
+        "link": "https://www.yahoo.com/news/videos/latest-ufo-files-reinforce-presence-080000436.html",
+        "source": "yahoo.com",
+        "date": "2026-12-12",
+        "summary": "The Pentagon’s ninth tranche of UFO files released Friday include 1952 accounts of mysterious flying orbs during the event known as “The Invasion of Washington.” “Very highly trained individuals — ...",
+        "kind": "news"
+      },
+      {
+        "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To Mysterious 1952 Washington, D.C., Sightings",
+        "link": "https://brobible.com/culture/article/pentagon-ninth-ufo-files-military-sightings/",
+        "source": "brobible.com",
+        "date": "2026-12-11",
+        "summary": "Unidentified Flying Object UFO The Pentagon released its ninth batch of declassified UFO files on Friday, including dozens of documents detailing the ...",
+        "kind": "news"
+      }
+    ]
   }
 ]
