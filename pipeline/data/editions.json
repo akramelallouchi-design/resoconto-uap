@@ -192,5 +192,31 @@
         "kind": "news"
       }
     ]
+  },
+  {
+    "number": 7,
+    "date": "2026-12-25",
+    "date_it": "25.12.2026",
+    "period_start": "16.12.2026",
+    "period_end": "25.12.2026",
+    "headline": "Top UAP News of 2026",
+    "items": [
+      {
+        "title": "Top UAP News of 2026",
+        "link": "https://uapnewscenter.com/top-uap-news-2026/",
+        "source": "uapnewscenter.com",
+        "date": "2026-12-23",
+        "summary": "In 2026, the center of gravity in UAP oversight and disclosure shifted away from the public congressional hearings that defined the previous several years. No formal open hearings on UAP took place in ...",
+        "kind": "news"
+      },
+      {
+        "title": "Disclosure Diaries Update #119",
+        "link": "https://www.disclosurediaries.com/disclosure-diaries-weekly-update-119/",
+        "source": "disclosurediaries.com",
+        "date": "2026-12-21",
+        "summary": "A summary of notable Disclosure updates from Dec 14-20, 2026",
+        "kind": "news"
+      }
+    ]
   }
 ]
